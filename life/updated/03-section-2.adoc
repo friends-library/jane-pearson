@@ -1,7 +1,7 @@
 == Chapter II.
 
 [.chapter-synopsis]
-* Her family Loss of two children
+* Her family; loss of two children
 * Decease of her husband
 * Her testimony concerning him
 * Decease of her only remaining son
@@ -142,7 +142,7 @@ and departed this life in 1784, my father-in-law dying a little before her.
 that the subject of them occasionally wrote a few poetic verses.
 On the event just mentioned, she poured forth her maternal feelings, nearly as follows,
 without any view to their insertion here;
-but perhaps the introduction of them may not be deemed improper.
+but perhaps the introduction of them may not be deemed improper.]
 
 === Lines on my beloved daughter, Hannah Pearson.
 
@@ -173,7 +173,7 @@ She felt compassion rise;
 While innocence, the richest gem!
 Sat lovely in her eyes.
 
-Strict modesty around her form.
+Strict modesty around her form,
 Was like a mantle cast;
 Her features beam`'d intelligence,
 But--these from earth are past!
@@ -185,8 +185,8 @@ O`'er my declining years.
 
 My dearest consort died again
 In Hannah`'s parting breath:
-My days are spent in grief,
-for who Has known so much of death?
+My days are spent in grief, for who
+Has known so much of death?
 
 Sweet were thy words, my beauteous child
 That thou to me express`'d,
@@ -220,12 +220,12 @@ To Paradise withdrew.
 
 Ye sister lilies! keep like her,
 Your innocence and love,
-When gather`'d from the earth,
-you`'ll then In beauty rise above.
+When gather`'d from the earth, you`'ll then
+In beauty rise above.
 ____
 
 [.offset]
-Returning now to the journal:]
++++[+++Returning now to the journal:]
 
 I was now left with three daughters.
 The family sits solitary that was once full of people;
@@ -326,7 +326,7 @@ She had a strong apprehension that she should die;
 but from a sweet prospect of good that I had had in our meeting a little before,
 in my low wading respecting her, I did believe all would be well.
 From this discovery, I took hold of a hope that she might recover;
-to which she remarked during her illness.
+to which she remarked during her illness:
 "`Mother,`" said she, "`you have been mistaken.`"
 I answered: "`My dear, I saw something so comfortable about you,
 I believed all would be well;`" she answered: "`All will be well,`" and added,
@@ -347,7 +347,7 @@ except it be faithfully to suffer with the suffering seed here.
 I have renewedly felt a precious union with our dear Lord in His crucified state,
 in the hearts of professors of Christianity.
 Oh, the plungings witnessed in our meetings!
-There is an active spirit that has got in, that it takes its food upon the surface,
+There is an active spirit that has got in, that takes its food upon the surface,
 or catches at it flying in the airy regions.
 With food of this nature, some seek to feed and to be fed.
 I have painfully sat under some recent testimonies,

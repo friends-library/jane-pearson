@@ -1,7 +1,7 @@
 == Chapter 2
 
 [.chapter-synopsis]
-* Her family Loss of two children
+* Her family; loss of two children
 * Decease of her husband
 * Her testimony concerning him
 * Decease of her only remaining son
@@ -189,12 +189,12 @@ My days are spent in grief, for who
 Has known so much of death!
 
 Sweet were your words, my beauteous child,
-That you to me express`'d.
+That you to me express`'d,
 When, watching your declining strength,
 I hung upon your breast.
 
 And in the anguish of my soul,
-To God prefer`'d my prayer.
+To God prefer`'d my prayer,
 That, in compassion, yet your life,
 He would be pleased to spare.
 
@@ -225,7 +225,7 @@ In beauty rise above.
 ____
 
 [.offset]
-Returning now to the journal:]
++++[+++Returning now to the journal:]
 
 I was now left with three daughters.
 The family sits solitary that was full of people;

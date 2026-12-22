@@ -1,7 +1,7 @@
 == Chapter II.
 
 [.chapter-synopsis]
-* Her family Loss of two children
+* Her family; Loss of two children
 * Decease of her husband
 * Her testimony concerning him
 * Decease of her only remaining son
@@ -120,7 +120,7 @@ that it was his requiring I should travel a little in the service of Truth.
 I gave up, and my friends favoured me with a certificate.
 I set off on my journey, with my much honoured friend Hannah Harris.
 I accompanied her through Lancashire,
-and then my dear friend Barbara Drevvry met me at Settle.
+and then my dear friend Barbara Drewry met me at Settle.
 We visited Yorkshire, except Richmond Monthly Meeting.
 Then feeling a strong draught home, I returned and found my family well,
 except my dear mother who resided with me.
@@ -141,7 +141,7 @@ and departed this life in 1784, my father-in-law dying a little before her.
 that the subject of them occasionally wrote a few verses.
 On the event just mentioned, she poured forth her maternal feelings, nearly as follows,
 without any view to their insertion here;
-but perhaps the introduction of them may not be deemed improper.
+but perhaps the introduction of them may not be deemed improper.]
 
 === Lines on my beloved daughter, Hannah Pearson.
 
@@ -188,12 +188,12 @@ My days are spent in grief, for who
 Has known so much of death!
 
 Sweet were your words, my beauteous child,
-That you to me express`'d.
+That you to me express`'d,
 When, watching your declining strength,
 I hung upon your breast.
 
 And in the anguish of my soul,
-To God prefer`'d my prayer.
+To God prefer`'d my prayer,
 That, in compassion, yet your life,
 He would be pleased to spare.
 
@@ -224,7 +224,7 @@ In beauty rise above.
 ____
 
 [.offset]
-Returning now to the journal:]
++++[+++Returning now to the journal:]
 
 I was now left with three daughters.
 The family sits solitary that was full of people;
